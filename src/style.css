@@ -12,7 +12,7 @@
   --rule: #CFCCC3;
   --rule-dark: #2C2C2C;
   --display: 'Oswald', 'Arial Narrow', sans-serif;
-  --sans: 'Inter', 'Helvetica Neue', sans-serif;
+  --sans: 'Barlow', 'Helvetica Neue', sans-serif;
   --max: 1240px;
   --pad: clamp(1.5rem, 4vw, 3.5rem);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -71,10 +71,9 @@ ul { list-style: none; }
 }
 
 .kicker {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.24em;
-  text-transform: uppercase;
   color: var(--red);
   margin-bottom: 1rem;
 }
@@ -117,7 +116,6 @@ ul { list-style: none; }
   font-weight: 600;
   font-size: 1.5rem;
   letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: var(--paper);
 }
 
@@ -139,7 +137,6 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 500;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: #A8A8A0;
   transition: color 0.2s var(--ease);
   position: relative;
@@ -269,7 +266,7 @@ ul { list-style: none; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(to top, rgba(12, 12, 12, 0.95) 0%, rgba(12, 12, 12, 0.35) 55%, rgba(12, 12, 12, 0.5) 100%);
+  background: rgba(12,12,12,0.78);
 }
 
 .hero-copy {
@@ -280,7 +277,6 @@ ul { list-style: none; }
 .hero-copy h1 {
   font-family: var(--display);
   font-weight: 600;
-  text-transform: uppercase;
   font-size: clamp(2.8rem, 8vw, 6rem);
   line-height: 1.0;
   letter-spacing: 0.01em;
@@ -289,9 +285,7 @@ ul { list-style: none; }
 }
 
 .hero-copy h1 em {
-  font-style: normal;
-  color: var(--red);
-}
+  font-style: italic; font-family: var(--display); }
 
 .hero-copy .lede {
   color: #C4C4BC;
@@ -313,9 +307,8 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   padding: 0.9rem 1.9rem;
-  transition: all 0.2s var(--ease);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn-solid {
@@ -358,7 +351,7 @@ ul { list-style: none; }
 
 .section { padding: clamp(4rem, 8vw, 7rem) 0; }
 .section-red { background: var(--red); color: var(--paper); }
-.section-dark { background: var(--ink-deep); border-top: 1px solid var(--rule-dark); border-bottom: 1px solid var(--rule-dark); }
+.section-dark { background: var(--ink-deep); }
 .section-stone { background: var(--stone); color: var(--ink); }
 
 .section-head { margin-bottom: clamp(2.5rem, 5vw, 4rem); max-width: 640px; }
@@ -366,7 +359,6 @@ ul { list-style: none; }
 .section-head h2 {
   font-family: var(--display);
   font-weight: 600;
-  text-transform: uppercase;
   font-size: clamp(2rem, 4.5vw, 3.2rem);
   line-height: 1;
   letter-spacing: 0.01em;
@@ -390,7 +382,6 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--red);
   border-bottom: 2px solid var(--red);
   padding-bottom: 2px;
@@ -433,7 +424,7 @@ ul { list-style: none; }
   height: 100%;
   object-fit: cover;
   filter: grayscale(40%);
-  transition: transform 0.5s var(--ease), filter 0.5s var(--ease);
+  transition: transform 300ms var(--ease), filter 300ms var(--ease);
 }
 
 .film-card:hover .film-img img { transform: scale(1.04); filter: grayscale(0%); }
@@ -444,7 +435,7 @@ ul { list-style: none; }
   left: 0.9rem;
   background: rgba(12, 12, 12, 0.85);
   color: var(--paper);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.1em;
   padding: 0.4rem 0.8rem;
@@ -453,10 +444,9 @@ ul { list-style: none; }
 .film-body { padding: 1.4rem; }
 
 .film-cat {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--red);
   margin-bottom: 0.35rem;
 }
@@ -464,7 +454,6 @@ ul { list-style: none; }
 .film-body h3 {
   font-family: var(--display);
   font-weight: 500;
-  text-transform: uppercase;
   font-size: 1.4rem;
   line-height: 1.1;
   color: var(--paper);
@@ -497,7 +486,6 @@ ul { list-style: none; }
   font-size: 0.76rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: rgba(232, 230, 224, 0.8);
 }
 
@@ -522,7 +510,7 @@ ul { list-style: none; }
 }
 
 .venue-no {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
   color: var(--red);
@@ -531,7 +519,6 @@ ul { list-style: none; }
 .venue-cell h3 {
   font-family: var(--display);
   font-weight: 500;
-  text-transform: uppercase;
   font-size: 1.5rem;
   color: var(--paper);
 }
@@ -543,10 +530,9 @@ ul { list-style: none; }
 }
 
 .venue-cap {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--mute);
   border-top: 1px solid var(--rule-dark);
   padding-top: 0.8rem;
@@ -608,7 +594,6 @@ ul { list-style: none; }
   font-size: 0.76rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: #6E6E68;
 }
 
@@ -629,17 +614,15 @@ ul { list-style: none; }
 .master-row:hover { background: var(--ink-panel); }
 
 .master-date {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--red);
 }
 
 .master-main h3 {
   font-family: var(--display);
   font-weight: 500;
-  text-transform: uppercase;
   font-size: 1.3rem;
   color: var(--paper);
   margin-bottom: 0.25rem;
@@ -652,10 +635,9 @@ ul { list-style: none; }
 }
 
 .master-venue {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--mute);
   white-space: nowrap;
 }
@@ -682,7 +664,6 @@ ul { list-style: none; }
 .cta-panel h2 {
   font-family: var(--display);
   font-weight: 600;
-  text-transform: uppercase;
   font-size: clamp(2.2rem, 4.5vw, 3.4rem);
   line-height: 1;
   color: var(--paper);
@@ -718,7 +699,6 @@ ul { list-style: none; }
 .footer-brand {
   font-family: var(--display);
   font-weight: 600;
-  text-transform: uppercase;
   font-size: 1.5rem;
   letter-spacing: 0.06em;
   color: var(--paper);
@@ -733,10 +713,9 @@ ul { list-style: none; }
 }
 
 .footer-col h4 {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: #8A8A84;
   margin-bottom: 1.1rem;
 }
@@ -794,7 +773,7 @@ ul { list-style: none; }
 .rv {
   opacity: 0;
   transform: translateY(16px);
-  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
+  transition: opacity 300ms var(--ease), transform 300ms var(--ease);
 }
 
 .rv.in { opacity: 1; transform: none; }
@@ -807,13 +786,11 @@ ul { list-style: none; }
 
 .page-hero {
   padding: calc(66px + clamp(3rem, 6vw, 5rem)) 0 clamp(2rem, 4vw, 3rem);
-  border-bottom: 1px solid var(--rule-dark);
 }
 
 .page-hero h1 {
   font-family: var(--display);
   font-weight: 600;
-  text-transform: uppercase;
   font-size: clamp(2.4rem, 6vw, 4.2rem);
   line-height: 1;
   letter-spacing: 0.01em;
@@ -836,7 +813,6 @@ ul { list-style: none; }
 .prog-day-title {
   font-family: var(--display);
   font-weight: 600;
-  text-transform: uppercase;
   font-size: 1.4rem;
   color: var(--red);
   margin-bottom: 1rem;
@@ -844,10 +820,9 @@ ul { list-style: none; }
 
 .prog-day-title span {
   font-family: var(--sans);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--mute);
   margin-left: 0.75rem;
 }
@@ -869,7 +844,6 @@ ul { list-style: none; }
 .prog-item h3 {
   font-family: var(--display);
   font-weight: 500;
-  text-transform: uppercase;
   font-size: 1.15rem;
   color: var(--paper);
 }
@@ -881,10 +855,9 @@ ul { list-style: none; }
 }
 
 .prog-item .venue {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--mute);
   white-space: nowrap;
 }
@@ -915,7 +888,6 @@ ul { list-style: none; }
 .about-grid h2 {
   font-family: var(--display);
   font-weight: 600;
-  text-transform: uppercase;
   font-size: clamp(1.9rem, 4vw, 2.8rem);
   line-height: 1;
   color: var(--paper);
@@ -955,10 +927,9 @@ ul { list-style: none; }
 }
 
 .ticket-name {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--red);
 }
 
@@ -1018,10 +989,9 @@ ul { list-style: none; }
 }
 
 .contact-info dt {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--mute);
 }
 
@@ -1042,10 +1012,9 @@ ul { list-style: none; }
 
 .contact-form label {
   display: block;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--mute);
   margin-bottom: 0.45rem;
 }
@@ -1065,7 +1034,7 @@ ul { list-style: none; }
 .contact-form input:focus,
 .contact-form textarea:focus,
 .contact-form select:focus {
-  outline: none;
+  outline: 2px solid var(--accent, currentColor); outline-offset: 2px;
   border-color: var(--red);
 }
 

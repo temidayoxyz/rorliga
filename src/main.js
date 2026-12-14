@@ -93,7 +93,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Rörliga Filmfestival · Stockholm</span>
+      <span class="footer-copy">© 2026 Rörliga Filmfestival, Stockholm</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/rorliga" target="_blank" rel="noopener noreferrer" aria-label="Rörliga on GitHub">
         ${GH_ICON} temidayoxyz/rorliga
       </a>
