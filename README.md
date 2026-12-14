@@ -9,7 +9,7 @@ Rörliga is a fictional documentary film festival held every November in Söderm
 ## Design Direction
 
 - **Visual style**: Cinematic — monochrome, signal red, condensed display type
-- **Typography**: Oswald (condensed display) + Inter (body)
+- **Typography**: Oswald (condensed display) + Barlow (body)
 - **Palette**: Ink `#141414`, Paper `#E8E6E0`, Red `#D64541`
 - **Imagery**: Photography-led — projectors, cinemas, filmmakers (Pexels, stored locally)
 - **Motion**: Scroll reveals, hover zooms with grayscale-to-color
